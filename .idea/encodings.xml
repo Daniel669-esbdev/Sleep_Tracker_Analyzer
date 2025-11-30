@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/SleepTracker.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/analyzer/BadSleepState.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/analyzer/CsSleep.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/analyzer/MaxSleep.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/analyzer/MinSleep.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/analyzer/SleepNights.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/analyzer/SleepType.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/analyzer/TotalSessions.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/model/SleepSession.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java/com/sleeptracker/model/SleepState.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/test/java/com/sleeptracker/analyzer/CsSleepTest.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/test/java/com/sleeptracker/analyzer/MaxSleepTest.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/test/java/com/sleeptracker/analyzer/MinSleepTest.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/test/java/com/sleeptracker/analyzer/SleepNightsTest.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/test/java/com/sleeptracker/analyzer/SleepTypeTest.java" charset="UTF-8" />
+  </component>
+</project>
